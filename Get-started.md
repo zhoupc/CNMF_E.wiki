@@ -1,11 +1,9 @@
-Download
-=======
+## Download
 OPTION 1: download the package using this [LINK](https://github.com/zhoupc/CNMF_E/archive/master.zip)
 
 OPTION 2: (recommended) clone the git repository <https://github.com/zhoupc/CNMF_E.git>. In this way, you are able to get the latest updates of the package within 1-line command or 1-button click. 
 
-Installation
-=======
+## Installation
 Run cnmfe_setup.m to add CNMF-E package to the search path of MATLAB
 
 `>> cnmfe_setup`
@@ -21,25 +19,20 @@ Other required MATLAB toolboxes are listed below.
 5. /curvefit/curvefit
 
 
-Example
-=======
+## Example
 The best way to get started is running a demo script for analyzing an example data. 
 
 `>> run demos/demo_endoscope.m ` 
 
-Questions
-=======
+## Questions
 You can ask questions by sending emails to zhoupc1988@gmail.com or joining our [slack channel](https://beat-ica.slack.com) for discussions. 
 
-Reference
-=======
+## Reference
 **Please cite this paper when you use CNMF-E in your research. Thanks!**
 
 **Zhou, P.**, Resendez, S.L., Rodriguez-Romaguera, J., Jimenez, J.C, Neufeld, S.Q., Stuber, G.D., Hen, R., Kheirbek, M.A., Sabatini, B.L., Kass, R.E., Paninski, L. (2016). [Efficient and accurate extraction of in vivo calcium signals from microendoscopic video data](https://arxiv.org/abs/1605.07266). arXiv Prepr, arXiv1605.07266.
 
-License
-=======
-
+## License
 Copyright 2016 Pengcheng Zhou
 
 This program is free software: you can redistribute it and/or modify
