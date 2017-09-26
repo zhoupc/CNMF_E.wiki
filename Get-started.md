@@ -19,8 +19,8 @@ Other required MATLAB toolboxes are listed below.
 5. /curvefit/curvefit
 
 
-## Example
-The best way to get started is running a demo script for analyzing an example data. We included three demo scripts for you to try. 
+## Examples
+The best way to get started is running a demo script for analyzing an example data. We included three demo scripts for you to try. You can modify these demos to process your own datasets. 
 
 1. demo_endoscope.m : this demo is good for exploratory analysis of your data. It gives you a good sense of different stages of CNMF-E pipeline and how different parameter selections influence your final results. 
 
