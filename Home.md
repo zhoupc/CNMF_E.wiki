@@ -5,7 +5,10 @@ CNMF-E is an automated toolbox for detecting neurons and extract their temporal 
 
 The letter 'E' in CNMF-E has two meanings: 1. endoscope; 2. extension. At the beginning, we want to modify the vanilla CNMF to processing micro-endoscopic data, which suffers from large contaminating background fluctuations. The related work was reported in our arXiv preprint [2]. The project was led by Pengcheng Zhou and Liam Paninski. This [CNMF-E](https://github.com/zhoupc/CNMF_E)  package is the implementation of our work, which is also built onto the original [CNMF](https://github.com/epnev/ca_source_extraction). 
 
-Our contributions to CNMF implementations are two folds: 1. a general background model to accurately model the background fluctuations and efficiently separate them from the neural signals; 2. plenty of functions that make the calcium imaging analysis easy to run and scalable to large-scale datasets. 
+Our contributions to CNMF implementations are two folds: 
+1. a general background model to accurately model the background fluctuations and efficiently separate them from the neural signals; 
+
+2. plenty of functions that make the calcium imaging analysis easy to run and scalable to large-scale datasets. 
 
 ## Highlights
 1. It uses class implementation to easily run the analysis with the least arguments passing.
