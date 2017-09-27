@@ -13,16 +13,16 @@ Our contributions to CNMF implementations are two folds:
 ## Highlights
 1. It uses class implementation to easily run the analysis with the least arguments passing.
 
-2. It is scalable to large-scale datasets easily. This has two important advantages: 
+2. It is scalable to large-scale datasets easily. It has two modes for dividing the large problem into small problems that can be easily handled using personal computers or processed in parallel using powerful workstations. These two modes are patch mode (divide FOV into small patches) and batch mode (segment a long recording into small batches temporally), and these two modes can be combined together. 
+
+This has three important advantages: 
 * analyze large data with a common desktop computer. 
 * boost the speed of analysis using parallel processing if the computer has a large RAM and multi-core CPU. 
+* track the same neuron across multiple days by letting neuron shapes shared across all batch (each session is one batch). 
 
 3. It has a logging system to keep track of the whole processing of the data, which is good for reproducible research. 
 
 4. All subproblem in the model are modularized and users can easily customize the implementation for their distinct problems. 
-
-## TO DO 
-1. tracking the same neurons across multiple days. 
 
 ## References
 [1] Pnevmatikakis, E.A., Soudry, D., Gao, Y., Machado, T.A., Merel, J., Pfau, D., Reardon, T., Mu, Y., Lacefield, C., Yang, W. and Ahrens, M., 2016. Simultaneous denoising, deconvolution, and demixing of calcium imaging data. Neuron, 89(2), pp.285-299.
