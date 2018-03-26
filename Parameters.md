@@ -2,6 +2,7 @@ The successful running of CNMF-E requires several parameter selections. We speci
 
 ## gSig & gSiz
 **gSig: the Gaussian width of the selected filtering kernel**
+
 **gSiz: the cut-off width of the filtering kernel. **
 The spatial filtering step is a very important procedure for running CNMF-E. Besides removing the background components, it also performs as a template matching for highlighting pixels within cell bodies. Thus the kernel usually approximates the spatial footprints of cell bodies in the FOV. 
 
